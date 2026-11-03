@@ -67,8 +67,7 @@ FUTURE INTERESTS:
 📫 How to reach me:
   - LinkedIn -- linkedin.com/in/jon-mcgill-14a8264
   - Gmail: jon.mcgill.2@gmail.com
-  - WhatsApp/Signal/Telegram: +358-46-9606497
-
+  - WhatsApp/Signal/Telegram: +358-46-6229420
 <!---
 jenkki-mies/jenkki-mies is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
