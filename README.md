@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @jenkki-mies
 
 GENERAL:
-  - 👀 I’m interested in machine learning, web app design, neuroscience, astonomy, mathematics, physics, psychology, history, languages and music (piano/singing).
+  - 👀 I’m interested in machine learning, web app design, neuroscience, astronomy, mathematics, physics, psychology, history, languages and music (piano/singing).
   - Education: California Institute of Technology 1988-1994 - BS Engineering and Applied Science
   - Languages and levels:
     - English native
@@ -21,8 +21,8 @@ GENERAL:
       -   Agere/LSI (now part of intel) 2005 - 2012
       -   Cavium 2013 - 14
 
-CURRENT PROJECTS:
-- At the moment, I'm taking "full stack web development" at Omnia in Espoo, Finland - taught by my old Nokia colleague, Petteri Lappalainen, and using Aalto FITech101: https://fitech101.aalto.fi/web-software-development/ as course material. Omnia Course Tools / Languagues list:
+FULL-STACK TRAINING:
+- I took a "full stack web development" course at Omnia in Espoo, Finland - taught by my old Nokia colleague, Petteri Lappalainen, and using Aalto FITech101: https://fitech101.aalto.fi/web-software-development/ as course material. Omnia Course Tools / Languages list:
   -  Windows 11 / Microsoft Teams
   -  VSCode
   -  git and github if you're reading this README.md, then you see my github account is @jenkki-mies
@@ -60,9 +60,8 @@ FUTURE INTERESTS:
   - I did all the free exercises but would like to do the entire course if I had more money).  It's based on PyCharm python.
   - Code available here: @ ️https://github.com/jenkki-mies/jenkki-mies
 - ⭐Coursera astronomy at Caltech TODO: finish AY1 online class
-- 🖖 I’m looking for an internship in connection with the full stack web development class (it's part of the class).
 - 💞️ I’m looking to collaborate on Machine Learning research and applications.
-- 🧠 Would like to work as a volunteer TA in the summer of 2024 (or later) for neuromatch teaching python / machine learning /mathematics /CNS
+- 🧠 Interested in volunteering / teaching Python, machine learning, mathematics, or computational neuroscience, e.g. as a volunteer TA for Neuromatch.
 
 📫 How to reach me:
   - LinkedIn -- linkedin.com/in/jon-mcgill-14a8264
